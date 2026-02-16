@@ -20,7 +20,6 @@ const siteConfig: SiteConfig = {
     },
     headerNavLinks: [
         { text: 'Home', href: '/' },
-        { text: 'About', href: '/about' },
         { text: 'Garden', href: '/garden' },
         { text: 'Tags', href: '/tags' },
         { text: 'Books', href: '/books' },
@@ -33,7 +32,7 @@ const siteConfig: SiteConfig = {
     ],
     hero: {
         title: 'Hi There & Welcome to My Corner of the Web!',
-        text: "Welcome to my website. I share my thoughts on technology, development, and continuous learning through curated notes and resources.",
+        text: "Welcome to my website. I share my thoughts on technology, development, and continuous learning through curated notes and resources.\n\nAbout Me: Hi, I'm Ab. Welcome to my corner of the web where I share my journey in technology, development, and continuous learning. This space serves as both a personal knowledge repository and a platform to share insights with others. This site is built with Astro and Tailwind CSS, combining performance with modern design principles. Here you'll find: Garden Notes - My evolving thoughts and learnings on various topics, Book Collection - Books I've read and recommend, Resources - Curated links and references I find valuable.",
         image: {
             // 3. USE THE IMPORTED VARIABLE HERE
             src: heroImage,
