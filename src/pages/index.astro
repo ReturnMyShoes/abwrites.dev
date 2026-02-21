@@ -1,56 +1,31 @@
 ---
 import { getCollection } from 'astro:content';
 import Button from '../components/Button.astro';
+import GardenCard from '../components/GardenCard.astro';
 import Hero from '../components/Hero.astro';
 import siteConfig from '../data/site-config';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
-// Fetch Website Notes (garden collection)
+// Fetch Garden Notes (garden collection)
 const gardenNotes = (await getCollection('garden')).sort((a, b) => new Date(b.data.created).getTime() - new Date(a.data.created).getTime());
-const featuredGardenNotes = gardenNotes.slice(0, 4);
+const featuredGardenNotes = gardenNotes.slice(0, 3);
 ---
 
 <BaseLayout description={siteConfig.description}>
     <Hero {...siteConfig.hero} />
 
-    {/* Website Notes Section */}
+    {/* Garden Notes Section */}
     {
         featuredGardenNotes?.length > 0 && (
             <div class="mb-20 sm:mb-28">
                 <div class="mb-10 flex items-center sm:mb-14">
                     <div class="h-px flex-grow bg-[var(--border-main)]" />
-                    <h2 class="px-6 font-serif text-2xl font-medium text-[var(--accent)] sm:text-3xl">Website Notes</h2>
+                    <h2 class="px-6 font-serif text-2xl font-medium text-[var(--accent)] sm:text-3xl">Garden Notes</h2>
                     <div class="h-px flex-grow bg-[var(--border-main)]" />
                 </div>
-                <div class="grid gap-8 sm:gap-10">
+                <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
                     {featuredGardenNotes.map((note) => (
-                        <article class="border-b border-[var(--border-main)] pb-10">
-                            <h3 class="font-serif text-xl leading-tight font-medium sm:text-2xl">
-                                <a href={`/garden/${note.id}/`} class="hover:underline hover:decoration-dashed hover:decoration-1 hover:underline-offset-4">
-                                    {note.data.title}
-                                </a>
-                            </h3>
-                            <div class="mt-2 text-sm text-[var(--text-muted)]">
-                                <time datetime={note.data.created.toISOString()}>
-                                    {new Date(note.data.created).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
-                                </time>
-                                {note.data.updated && (
-                                    <span class="ml-2">
-                                        (Updated{' '}
-                                        <time datetime={note.data.updated.toISOString()}>
-                                            {new Date(note.data.updated).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
-                                        </time>
-                                        )
-                                    </span>
-                                )}
-                            </div>
-                            {note.data.description && <p class="mt-3 text-sm leading-normal text-[var(--text-main)] opacity-90">{note.data.description}</p>}
-                            <div class="mt-4">
-                                <a href={`/garden/${note.id}/`} class="font-serif text-sm text-[var(--accent)] italic hover:underline">
-                                    Read note →
-                                </a>
-                            </div>
-                        </article>
+                        <GardenCard post={note} />
                     ))}
                 </div>
                 <div class="mt-14 text-center sm:mt-18">

@@ -37,12 +37,12 @@ const { Content } = await render(note);
                 <GardenBadge status={status} />
                 <span class="text-sm text-[var(--text-muted)]">
                     <time datetime={created.toISOString()}>
-                        {new Date(created).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+                        {new Date(created).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric' })}
                     </time>
                     {updated && (
                         <span class="ml-2">
                             (Updated <time datetime={updated.toISOString()}>
-                                {new Date(updated).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+                                {new Date(updated).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric' })}
                             </time>)
                         </span>
                     )}
@@ -81,7 +81,7 @@ const { Content } = await render(note);
                         </h3>
                         <div class="mt-2 text-sm text-[var(--text-muted)]">
                             <time datetime={nextNote.data.created.toISOString()}>
-                                {new Date(nextNote.data.created).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+                                {new Date(nextNote.data.created).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric' })}
                             </time>
                         </div>
                         {nextNote.data.description && (
@@ -100,7 +100,7 @@ const { Content } = await render(note);
                         </h3>
                         <div class="mt-2 text-sm text-[var(--text-muted)]">
                             <time datetime={prevNote.data.created.toISOString()}>
-                                {new Date(prevNote.data.created).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+                                {new Date(prevNote.data.created).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric' })}
                             </time>
                         </div>
                         {prevNote.data.description && (

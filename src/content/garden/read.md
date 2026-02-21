@@ -2,6 +2,7 @@
 title: 'Reading Update'
 description: Reading Update
 created: '2024-08-08'
+updated: '2026-02-15'
 status: 'seeds'
 tags:
   - Personal

@@ -18,9 +18,16 @@ const icon = status === 'seeds' ? '🌱' : status === 'trees' ? '🌳' : '🍎';
     >
         <div class="mb-4 flex items-center justify-between">
             <span class="text-3xl">{icon}</span>
-            <span class="font-serif text-xs text-[var(--accent-light)] italic">
-                <FormattedDate date={created} />
-            </span>
+            <div class="flex flex-col items-end gap-1">
+                <span class="font-serif text-xs text-[var(--accent-light)] italic">
+                    <FormattedDate date={created} />
+                </span>
+                {updated && (
+                    <span class="font-serif text-[10px] text-[var(--text-muted)] italic">
+                        (Updated <FormattedDate date={updated} />)
+                    </span>
+                )}
+            </div>
         </div>
 
         <h3 class="mb-3 font-serif text-2xl leading-tight font-medium text-[var(--text-main)] transition-colors group-hover:text-[var(--accent)]">
