@@ -2,13 +2,19 @@
 title: 'Website Update'
 description: Website Update
 created: '2025-12-13'
-updated: '2026-02-05'
+updated: '2026-02-21'
 status: 'seeds'
 tags:
   - Github
   - Astro
   - Website
 ---
+
+<p>
+Saturday, February 21, 2026
+I've been playing around with the site. I've been using Antigravity and Claude Code to help me with it. I've also been using Obsidian to help me with my notes. I'm not sure if i like it yet. It's a lot of work to keep up with.
+
+</p>
 
 <p>
 Thursday, February 05, 2026
