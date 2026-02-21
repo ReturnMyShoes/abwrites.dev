@@ -11,7 +11,7 @@ const siteConfig: SiteConfig = {
         src: avatarImage, 
         alt: 'Ab'
     },
-    title: "Ab's Website",
+    title: "Digital Roots",
     subtitle: 'Website & Books',
     description: 'A curated collection of notes, books, and resources on technology, development, and digital innovation.',
     image: {
