@@ -1,0 +1,36 @@
+---
+type Props = {
+    title: string;
+    url: string;
+    desc?: string;
+    icon?: string;
+    class?: string;
+};
+
+const { title, url, desc, icon = '🔗', class: className } = Astro.props;
+
+// Derive a clean hostname for display
+const hostname = (() => {
+    try { return new URL(url).hostname.replace(/^www\./, ''); }
+    catch { return url; }
+})();
+---
+
+<article class:list={['group relative h-full', className]}>
+    <a href={url} target="_blank" rel="noopener noreferrer" class="absolute inset-0 z-10" aria-label={title}></a>
+    <div class="flex h-full flex-col rounded-xl border-2 border-[var(--border-main)] bg-[var(--bg-main)] p-5 transition-all hover:-translate-y-1 hover:border-[var(--accent)] hover:shadow-lg">
+        <div class="mb-3 flex items-center justify-between gap-2">
+            <span class="text-2xl" aria-hidden="true">{icon}</span>
+            <span class="text-xs text-[var(--text-muted)] font-mono truncate">{hostname}</span>
+        </div>
+        <h3 class="mb-2 font-serif text-lg font-medium leading-snug text-[var(--text-main)] transition-colors group-hover:text-[var(--accent)]">
+            {title}
+        </h3>
+        {desc && (
+            <p class="mb-4 flex-grow text-sm leading-relaxed text-[var(--text-main)] opacity-80 line-clamp-3">{desc}</p>
+        )}
+        <div class="mt-auto border-t border-[var(--border-main)] pt-3 text-right">
+            <span class="text-xs text-[var(--accent)] font-medium">Visit ↗</span>
+        </div>
+    </div>
+</article>
