@@ -14,7 +14,7 @@ const stars = rating ? '⭐'.repeat(rating) : '';
 
 <article class:list={["group relative h-full", className]}>
     <a href={`/books/${book.id}/`} class="absolute inset-0 z-10"></a>
-    <div class="flex flex-col h-full rounded-xl border-2 border-[var(--border-main)] bg-[var(--bg-main)] p-6 transition-all hover:border-[var(--accent)] hover:shadow-lg hover:-translate-y-1">
+    <div class="card flex flex-col h-full rounded-xl hover:border-[var(--accent)]">
         <div class="mb-4 flex items-start gap-4">
             {cover && (
                 <div class="flex-shrink-0">

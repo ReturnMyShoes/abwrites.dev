@@ -18,7 +18,7 @@ const hostname = (() => {
 
 <article class:list={['group relative h-full', className]}>
     <a href={url} target="_blank" rel="noopener noreferrer" class="absolute inset-0 z-10" aria-label={title}></a>
-    <div class="flex h-full flex-col rounded-xl border-2 border-[var(--border-main)] bg-[var(--bg-main)] p-5 transition-all hover:-translate-y-1 hover:border-[var(--accent)] hover:shadow-lg">
+    <div class="card flex h-full flex-col rounded-xl hover:-translate-y-1 hover:border-[var(--accent)]">
         <div class="mb-3 flex items-center justify-between gap-2">
             <span class="text-2xl" aria-hidden="true">{icon}</span>
             <span class="text-xs text-[var(--text-muted)] font-mono truncate">{hostname}</span>

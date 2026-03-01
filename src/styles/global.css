@@ -37,6 +37,15 @@ body {
     position: relative;
 }
 
+
+
+
+
+
+
+
+
+
 body::before {
     content: '';
     position: fixed;
@@ -299,4 +308,55 @@ html.dark {
     .text-pretty {
         text-wrap: pretty;
     }
+}
+
+/* Paper card styles */
+.card {
+    background-color: #faf8f5;
+    background-image: url('../assets/images/pngtree-white-paper-grain-of-texture-material-fold-image_1055655.jpg');
+    background-blend-mode: multiply;
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    transition: all 0.3s ease;
+    border: 1px solid var(--border-main);
+}
+
+html.dark .card {
+    background-color: #1a1916;
+    background-image: url('../assets/images/pngtree-white-paper-grain-of-texture-material-fold-image_1055655.jpg');
+    background-blend-mode: screen;
+    background-size: cover;
+    background-position: center;
+    /* screen blend makes card appear light, so use dark text */
+    color: #1e293b;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --accent: #0f766e;
+    --accent-light: #14b8a6;
+    --border-main: #e2e8f0;
+}
+
+.card:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+}
+
+.card.paper-elevated {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.06);
+}
+
+.card.paper-elevated:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15), 0 4px 6px rgba(0, 0, 0, 0.06);
+}
+
+.card.paper-parchment {
+    background: var(--bg-muted);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.card.paper-parchment:hover {
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
 }

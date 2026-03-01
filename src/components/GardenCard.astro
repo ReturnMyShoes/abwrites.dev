@@ -14,16 +14,16 @@ const icon = status === 'seeds' ? '🌱' : status === 'trees' ? '🌳' : '🍎';
 <article class:list={['group relative h-full', className]}>
     <a href={`/garden/${post.id}/`} class="absolute inset-0 z-10"></a>
     <div
-        class="flex h-full flex-col rounded-xl border-2 border-[var(--border-main)] bg-[var(--bg-main)] p-6 transition-all hover:-translate-y-1 hover:border-[var(--accent)] hover:shadow-lg"
+        class="card flex h-full flex-col rounded-xl hover:-translate-y-1 hover:border-[var(--accent)]"
     >
         <div class="mb-4 flex items-center justify-between">
             <span class="text-3xl">{icon}</span>
             <div class="flex flex-col items-end gap-1">
-                <span class="font-serif text-xs text-[var(--accent-light)] italic">
+                <span class="font-serif text-xs text-[var(--accent-light)] italic rounded px-1.5 py-0.5 bg-[var(--bg-main)]">
                     <FormattedDate date={created} />
                 </span>
                 {updated && (
-                    <span class="font-serif text-[10px] text-[var(--text-muted)] italic">
+                    <span class="font-serif text-[10px] text-[var(--text-muted)] italic rounded px-1.5 py-0.5 bg-[var(--bg-main)]">
                         (Updated <FormattedDate date={updated} />)
                     </span>
                 )}
