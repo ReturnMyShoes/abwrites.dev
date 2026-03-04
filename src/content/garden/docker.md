@@ -34,7 +34,7 @@ docker container prune
 
 # List all images
 docker images
-# 🐳 Docker Cheat Sheet
+### 🐳 Docker Cheat Sheet
 
 ## Images
 ```bash
@@ -130,78 +130,78 @@ docker import app.tar                # Import as image
 ---
 
 > **Tip:** Most commands accept the first few characters of an ID — you don't need the full container/image ID.
-# Remove an image
+### Remove an image
 docker rmi <image_name_or_id>
 
-# Remove all unused images
+### Remove all unused images
 docker image prune -a
 
-# Build an image from a Dockerfile
+### Build an image from a Dockerfile
 docker build -t <image_name> .
 
-# Run a container from an image
+### Run a container from an image
 docker run -d -p <host_port>:<container_port> <image_name>
 
-# View logs of a container
+### View logs of a container
 docker logs <container_name_or_id>
 
-# Follow logs in real-time
+### Follow logs in real-time
 docker logs -f <container_name_or_id>
 
-# Execute a command in a running container
+### Execute a command in a running container
 docker exec -it <container_name_or_id> <command>
 
-# View container processes
+### View container processes
 docker top <container_name_or_id>
 
-# View container resource usage
+### View container resource usage
 docker stats
 
-# View detailed information about a container
+### View detailed information about a container
 docker inspect <container_name_or_id>
 
-# View detailed information about an image
+### View detailed information about an image
 docker inspect <image_name_or_id>
 
-# List all networks
+### List all networks
 docker network ls
 
-# Create a network
+### Create a network
 docker network create <network_name>
 
-# Remove a network
+### Remove a network
 docker network rm <network_name>
 
-# Connect a container to a network
+### Connect a container to a network
 docker network connect <network_name> <container_name_or_id>
 
-# Disconnect a container from a network
+### Disconnect a container from a network
 docker network disconnect <network_name> <container_name_or_id>
 
-# List all volumes
+### List all volumes
 docker volume ls
 
-# Create a volume
+### Create a volume
 docker volume create <volume_name>
 
-# Remove a volume
+### Remove a volume
 docker volume rm <volume_name>
 
-# Remove all unused volumes
+### Remove all unused volumes
 docker volume prune
 
-# View Docker system information
+### View Docker system information
 docker info
 
-# View Docker version
+### View Docker version
 docker version
 
-# Clean up unused Docker resources
+### Clean up unused Docker resources
 docker system prune
 
-# Clean up everything including networks and volumes
+### Clean up everything including networks and volumes
 docker system prune -a
 
-# Clean up everything including networks, volumes, and images
+### Clean up everything including networks, volumes, and images
 docker system prune -a -f
 ```
