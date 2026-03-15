@@ -11,7 +11,7 @@ tags:
 
 
 ## Start
-Crea your repository in GitHub, name it "your-repo-name".
+Createe your repository in GitHub, name it "your-repo-name".
 
 cd into the folder.
 
