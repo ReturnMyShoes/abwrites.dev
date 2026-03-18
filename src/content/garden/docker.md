@@ -8,7 +8,7 @@ tags:
   - docker
 ---
 
-## Docker Commands
+## Docker Command
 
 ```bash
 # List all running containers
