@@ -1,5 +1,7 @@
 {
-  "projects": {},
+  "projects": {
+    "wtf": "guestbooook-abc80"
+  },
   "targets": {},
   "etags": {}
 }
