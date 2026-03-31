@@ -309,13 +309,9 @@ html.dark {
 
 html.dark .card {
     background-color: #1a1916;
-    /* screen blend makes card appear light, so use dark text */
-    color: #1e293b;
-    --text-main: #1e293b;
-    --text-muted: #64748b;
-    --accent: #0f766e;
-    --accent-light: #14b8a6;
-    --border-main: #e2e8f0;
+    color: #f1f5f9;
+    --text-main: #f1f5f9;
+    --text-muted: #94a3b8;
 }
 
 .card:hover {
