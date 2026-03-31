@@ -2,12 +2,12 @@ import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-    apiKey: import.meta.env.PUBLIC_FIREBASE_API_KEY,
-    authDomain: import.meta.env.PUBLIC_FIREBASE_AUTH_DOMAIN,
-    projectId: import.meta.env.PUBLIC_FIREBASE_PROJECT_ID,
-    storageBucket: import.meta.env.PUBLIC_FIREBASE_STORAGE_BUCKET,
-    messagingSenderId: import.meta.env.PUBLIC_FIREBASE_MESSAGING_SENDER_ID,
-    appId: import.meta.env.PUBLIC_FIREBASE_APP_ID
+    apiKey: "AIzaSyAwB8kKS7UFGXK-XGLGRTEMcNZwXJE7LiU",
+    authDomain: "guestbooook-abc80.firebaseapp.com",
+    projectId: "guestbooook-abc80",
+    storageBucket: "guestbooook-abc80.firebasestorage.app",
+    messagingSenderId: "1019066379206",
+    appId: "1:1019066379206:web:04dd2c1c41ced5600460c7"
 };
 
 const app = initializeApp(firebaseConfig);
