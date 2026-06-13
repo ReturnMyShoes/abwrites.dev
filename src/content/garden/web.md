@@ -2,13 +2,18 @@
 title: 'Website Update'
 description: Website Update
 created: '2025-12-13'
-updated: '2026-02-21'
+updated: '2026-06-12'
 status: 'seeds'
 tags:
   - Github
   - Astro
   - Website
 ---
+
+<p>
+Friday, June 12, 2026
+I've changed editors to Cursor from Googles Antigravity. I don't want google knowing my shit. Left Microsofts Github to self host, cause, well you know, I don't want microsft knowing my shit. I'm self hosting my own search engine, guess i was one step ahead of google seeing now their search is gone or changed i guess. I havent tried it in a very long time but it's what i've heard. Let's see, what else is going on. I've deleted my digital garden from the web, it may still be a little here , a little there, but the main one from Obsidian is gone. I've done little editing to this site and my other site and have been creating mostly. Mainly to my server. Well, that's about it for now. More updates later...
+</p>
 
 <p>
 Saturday, February 21, 2026
