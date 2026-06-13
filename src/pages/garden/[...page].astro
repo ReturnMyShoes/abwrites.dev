@@ -19,8 +19,8 @@ const { page } = Astro.props;
 const notes = page.data;
 ---
 
-<BaseLayout title="Garden Notes" description="A collection of evolving notes and thoughts" showHeader={true}>
-    <h1 class="mb-12 font-serif text-2xl leading-tight italic sm:mb-16 sm:text-4xl">Garden Notes</h1>
+<BaseLayout title="Melding Pot" description="A collection of evolving notes and thoughts" showHeader={true}>
+    <h1 class="mb-12 font-serif text-2xl leading-tight italic sm:mb-16 sm:text-4xl">Melding Pot</h1>
     <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {notes.map((note) => (
             <GardenCard post={note} />

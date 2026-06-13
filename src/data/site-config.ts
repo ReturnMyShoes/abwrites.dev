@@ -11,7 +11,7 @@ const siteConfig: SiteConfig = {
         src: avatarImage, 
         alt: 'Ab'
     },
-    title: "Digital Roots",
+    title: "Ab's Compendium",
     subtitle: 'Website & Books',
     description: 'A curated collection of notes, books, and resources on technology, development, and digital innovation.',
     image: {
@@ -20,7 +20,7 @@ const siteConfig: SiteConfig = {
     },
     headerNavLinks: [
         { text: 'Home', href: '/' },
-        { text: 'Garden', href: '/garden' },
+        { text: 'Mind', href: '/garden' },
         { text: 'Tags', href: '/tags' },
         { text: 'Books', href: '/books' },
         { text: 'Guestbook', href: '/guestbook' },
