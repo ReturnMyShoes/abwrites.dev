@@ -11,8 +11,11 @@ const description = "A curated list of my favorite books and reading history.";
 const imageFiles = import.meta.glob<{ default: ImageMetadata }>('/src/assets/images/**/*.{jpeg,jpg,png,gif}', { eager: true });
 
 // 2. Helper to find the correct image
-const getCover = (path: string) => {
+const getCover = (path?: string) => {
     // This matches your folder structure (e.g., "s/1 (1).jpg")
+    if (!path) {
+        return null;
+    }
     const fullPath = `/src/assets/images/${path}`;
     const img = imageFiles[fullPath];
     if (!img) {
@@ -225,7 +228,8 @@ const library = [
             { title: "A Clash of Kings", link: "https://www.goodreads.com/book/show/10572.A_Clash_of_Kings", img: "rrm/1 (2).png" },
             { title: "A Storm of Swords", link: "https://www.goodreads.com/book/show/10396652-a-storm-of-swords", img: "rrm/1 (3).png" },
             { title: "A Feast for Crows", link: "https://www.goodreads.com/book/show/385001.A_Feast_for_Crows", img: "rrm/1 (4).png" },
-            { title: "A Dance with Dragons", link: "https://www.goodreads.com/book/show/10664113-a-dance-with-dragons", img: "rrm/1 (5).png" }
+            { title: "A Dance with Dragons", link: "https://www.goodreads.com/book/show/10664113-a-dance-with-dragons", img: "rrm/1 (5).png" },
+            { title: "The World of Ice & Fire: The Untold History of Westeros and the Game of Thrones", link: "https://www.audible.com/pd/The-World-of-Ice-Fire-Audiobook/B00M22DPWO", img: "rrm/17345242.jpg" }
         ]
     },
     {
@@ -390,6 +394,62 @@ const library = [
         author: "Pat McDoyle - Audiobook",
         books: [
             { title: "Messengers", link: "https://www.amazon.com/dp/B0GNHB5663", img: "pm/mess.jpg" },
+            ]
+    },
+    
+    {
+        author: "Caroline Bicks - Audiobook",
+        books: [
+            { title: "Monsters in the Archives: My Year of Fear with Stephen King", link: "https://www.audible.com/pd/Monsters-in-the-Archives-Audiobook/B0FKTVBDDJ", img: "Caroline Bicks/239151034.jpg" },
+            ]
+    },
+    {
+        author: "Andrew Warner - Audiobook",
+        books: [
+            { title: "Linux for Absolute Beginners: An Introduction to the Linux Operating System, Including Commands, Editors, and Shell Programming", link: "https://www.audible.com/pd/Linux-for-Absolute-Beginners-An-Introduction-to-the-Linux-Operating-System-Including-Commands-Editors-and-Shell-Programming-Audiobook/B0F486GSMC", img: "Andrew Warner/58452761.jpg" },
+            ]
+    },
+    {
+        author: "Ray Nayler - Audiobook",
+        books: [
+            { title: "Palaces of the Crow", link: "https://www.audible.com/pd/Palaces-of-the-Crow-Audiobook/B0G3VK8L59", img: "Ray Nayler/244398021.jpg" },
+            ]
+    },
+    {
+        author: "Scott Lewis - Audiobook",
+        books: [
+            { title: "Mythology: Mega Collection: Classic Stories from the Greek, Celtic, Norse, Japanese, Hindu, Chinese, Mesopotamian and Egyptian Mythology", link: "https://www.audible.com/pd/Mythology-Mega-Collection-Audiobook/B07KXVVBHV", img: "Scott Lewis/43209632.jpg" },
+            ]
+    },
+    {
+        author: "Michio Kaku - Audiobook",
+        books: [
+            { title: "Parallel Worlds: A Journey Through Creation, Higher Dimensions, and the Future of the Cosmos", link: "https://www.audible.com/pd/Parallel-Worlds-Audiobook/B01GVZS2PW", img: "Michio Kaku/33418.jpg" },
+            ]
+    },
+    {
+        author: "Chip Huyen - Audiobook",
+        books: [
+            { title: "AI Engineering: Building Applications with Foundation Models", link: "https://www.audible.com/pd/AI-Engineering-Audiobook/B0DWJ1SP94", img: "Chip Huyen/216848047.png" },
+            ]
+    },
+    {
+        author: "Kylie Lee Baker - Audiobook",
+        books: [
+            { title: "Japanese Gothic", link: "https://www.audible.com/pd/Japanese-Gothic-Audiobook/B0FR69VKMH", img: "Kylie Lee Baker/233333688.jpg" },
+            { title: "Bat Eater and Other Names for Cora Zeng", link: "https://www.audible.com/pd/Bat-Eater-and-Other-Names-for-Cora-Zeng-Audiobook/B0D3RBN58J", img: "Kylie Lee Baker/218185743.jpg" },
+            ]
+    },
+    {
+        author: "Various Ancient Authors - Audiobook",
+        books: [
+            { title: "The Complete Books of Enoch Collection", link: "https://www.audible.com/pd/The-Complete-Books-of-Enoch-Collection-Audiobook/B0GFPQ62YT", img: "Various Ancient Authors/245620087.jpg" },
+            ]
+    },
+    {
+        author: "Boo Walker - Audiobook",
+        books: [
+            { title: "An Echo in Time", link: "https://www.audible.com/pd/An-Echo-in-Time-Audiobook/B0CS73V5PV", img: "Boo Walker/201793870.jpg" },
             ]
     },
     
