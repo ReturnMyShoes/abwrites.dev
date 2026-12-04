@@ -23,7 +23,6 @@ const siteConfig: SiteConfig = {
         { text: 'Mind', href: '/garden' },
         { text: 'Tags', href: '/tags' },
         { text: 'Books', href: '/books' },
-        { text: 'Guestbook', href: '/guestbook' },
         { text: 'Favorites', href: '/favorites' },
     ],
     footerNavLinks: [],
