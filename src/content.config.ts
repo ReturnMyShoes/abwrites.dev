@@ -53,8 +53,27 @@ const books = defineCollection({
   }),
 });
 
+// 2. Library (Reading List + Audiobooks)
+// Single JSON file, validated by this schema. Add a book by editing
+// src/data/library.json — no page/template changes needed.
+const library = defineCollection({
+  loader: glob({ pattern: 'library.json', base: './src/data' }),
+  schema: z.object({
+    groups: z.array(z.object({
+      author: z.string(),
+      website: z.string().url().optional(),
+      books: z.array(z.object({
+        title: z.string(),
+        link: z.string().url(),
+        img: z.string().min(1),
+      })),
+    })),
+  }),
+});
+
 // --- SINGLE EXPORT ---
 export const collections = {
   garden,
-  books
+  books,
+  library
 };
