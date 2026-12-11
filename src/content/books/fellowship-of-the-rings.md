@@ -16,7 +16,7 @@
 #
 # FRONTMATTER FIELDS (all are optional except title and author):
 # --------------------------------------------------------------
-title: 'Fellowship Of The Rings'
+title: 'The Fellowship of the Ring'
 author: 'John Ronald Reuel Tolkien'
 # Rating from 1-5 stars
 rating: 5
