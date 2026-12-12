@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const title = '404 - Page Not Found';
+const description = "This page doesn't exist or has been moved.";
+---
+
+<BaseLayout title={title} description={description}>
+    <div class="flex flex-col items-center justify-center py-24 text-center">
+        <p class="font-mono text-sm font-semibold uppercase tracking-widest text-[var(--accent)]">Error 404</p>
+        <h1 class="mt-4 text-4xl font-bold">Page not found</h1>
+        <p class="mt-4 max-w-md text-[var(--text-muted)]">
+            This page doesn't exist, or it has been moved somewhere else in the garden.
+        </p>
+        <a
+            href="/"
+            class="mt-8 rounded-md bg-[var(--accent)] px-5 py-2.5 font-semibold text-white transition hover:opacity-90"
+        >
+            Back to Home
+        </a>
+    </div>
+</BaseLayout>

@@ -2,10 +2,11 @@
 // Note: We use the relative path to where the files are located in src/assets/images/books/book/
 import heroImage from '../assets/images/book/555.png';
 import avatarImage from '../assets/images/book/555b.png';
+import ogCardImage from '../assets/images/og-card.jpg';
 import type { SiteConfig } from '../types';
 
 const siteConfig: SiteConfig = {
-    website: 'https://abs-garden.com',
+    website: 'https://abwrites.dev',
     avatar: {
         // 2. USE THE IMPORTED VARIABLE HERE
         src: avatarImage, 
@@ -15,8 +16,8 @@ const siteConfig: SiteConfig = {
     subtitle: 'Website & Books',
     description: 'A curated collection of notes, books, and resources on technology, development, and digital innovation.',
     image: {
-        src: '/dante-preview.jpg', // This is fine if dante-preview.jpg is still in public/
-        alt: 'Dante - Astro.js and Tailwind CSS theme'
+        src: ogCardImage,
+        alt: "Ab's Compendium — notes, books & resources"
     },
     headerNavLinks: [
         { text: 'Home', href: '/' },
